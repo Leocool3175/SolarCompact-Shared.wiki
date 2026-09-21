@@ -1,1 +1,0 @@
-Willkommen in der Dokumentation von SolarCompact, Abbschlussprojekt 2026.
