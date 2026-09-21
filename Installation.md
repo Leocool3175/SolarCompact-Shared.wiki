@@ -2,8 +2,8 @@
 
 SolarCompact funktioniert auf folgeden OS:
 
-- *MacOS** *(Silicon & Intel)*
-- *Windows** *(Any Chip)*
+- **MacOS** *(Silicon & Intel)*
+- **Windows** *(Any Chip)*
 - **Linux** *(Intel based Computers)*
 
 
